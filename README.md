@@ -1,0 +1,1 @@
+# fotocasa-property-scraper-assets
